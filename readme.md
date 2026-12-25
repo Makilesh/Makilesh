@@ -156,15 +156,6 @@ Vector Embeddings • MLOps
 
 <br>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Makilesh&theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Makilesh&theme=github" width="49%" alt="Most used languages"/>
-  </picture>
-</div>
-
-<br>
-
 <!-- ═══════════════════ CONNECT ═══════════════════ -->
 <h2 align="center">📫 Let's Connect</h2>
 
@@ -180,7 +171,7 @@ Vector Embeddings • MLOps
 
 <div align="center">
   <h3>
-    <i>"Let's turn ideas into impact — drop a star ⭐, fork, or DM; let's ship something epic."</i>
+    <i>"Drop a star ⭐, fork, or DM; let's ship something epic."</i>
   </h3>
 </div>
 
