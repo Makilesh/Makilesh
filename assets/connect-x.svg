@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 92" width="370" height="92" role="img" aria-labelledby="t" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<title id="t">X: @MakileshM</title>
+<defs>
+<radialGradient id="g1" cx="15%" cy="0%" r="80%"><stop offset="0" stop-color="#58A6FF" stop-opacity=".4"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="95%" cy="100%" r="80%"><stop offset="0" stop-color="#1F6FEB" stop-opacity=".5"/><stop offset="1" stop-color="#1F6FEB" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1.500" y="1.500" width="367" height="89" rx="44.500" fill="#0C1629"/>
+<rect x="1.500" y="1.500" width="367" height="89" rx="44.500" fill="url(#g1)"/>
+<rect x="1.500" y="1.500" width="367" height="89" rx="44.500" fill="url(#g2)" stroke="#58A6FF" stroke-opacity=".7" stroke-width="1.8"/>
+<circle cx="48" cy="46" r="29" fill="#1F6FEB"/>
+<path transform="translate(36 34)" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="#fff"/>
+<text x="92" y="39" font-size="17" font-weight="600" fill="#79C0FF">X</text>
+<text x="92" y="65" font-size="20" font-weight="700" fill="#F0F6FC">@MakileshM</text>
+</svg>

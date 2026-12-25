@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 256" width="560" height="256" role="img" aria-labelledby="t" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+<title id="t">Last Day: Offboards a GitHub org member without breaking what depends on them. A person approves before anything changes.</title>
+<defs>
+<radialGradient id="g1" cx="15%" cy="0%" r="70%"><stop offset="0" stop-color="#58A6FF" stop-opacity=".38"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="90%" cy="100%" r="70%"><stop offset="0" stop-color="#1F6FEB" stop-opacity=".45"/><stop offset="1" stop-color="#1F6FEB" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="558" height="254" rx="20" fill="#0C1629"/>
+<rect x="1" y="1" width="558" height="254" rx="20" fill="url(#g1)"/>
+<rect x="1" y="1" width="558" height="254" rx="20" fill="url(#g2)" stroke="#58A6FF" stroke-opacity=".6" stroke-width="1.5"/>
+<path d="M1 42H559" stroke="#58A6FF" stroke-opacity=".35"/>
+<text x="28" y="27" font-size="15" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" fill="#79C0FF">Lastday_Offboarding_agent</text>
+<circle cx="532" cy="22" r="5" fill="#58A6FF"/>
+<text x="27" y="84" font-size="28" font-weight="800" fill="#F0F6FC">Last Day</text>
+<text x="28" y="122" font-size="19" fill="#B6D4F5">Offboards a GitHub org member without</text><text x="28" y="149" font-size="19" fill="#B6D4F5">breaking what depends on them. A person</text><text x="28" y="176" font-size="19" fill="#B6D4F5">approves before anything changes.</text>
+<rect x="28" y="200" width="100" height="32" rx="16" fill="#58A6FF" fill-opacity=".1" stroke="#58A6FF" stroke-opacity=".55"/><text x="78.0" y="221.500" text-anchor="middle" font-size="15.500" font-weight="600" fill="#E6F1FF">AI agent</text><rect x="138" y="200" width="122" height="32" rx="16" fill="#58A6FF" fill-opacity=".1" stroke="#58A6FF" stroke-opacity=".55"/><text x="199.0" y="221.500" text-anchor="middle" font-size="15.500" font-weight="600" fill="#E6F1FF">MCP server</text>
+<circle cx="490" cy="124" r="34" fill="none" stroke="#58A6FF" stroke-opacity=".18" stroke-width="9"/>
+<circle cx="490" cy="124" r="34" fill="none" stroke="#58A6FF" stroke-width="9" stroke-dasharray="213.6 213.6" transform="rotate(-90 490 124)"/>
+<text x="490" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#F0F6FC">100%</text>
+<text x="490" y="184" text-anchor="middle" font-size="14" fill="#A5D0FF">Python</text>
+</svg>
