@@ -74,7 +74,7 @@
 <br>
 
 <!-- ═══════════════════ PROJECTS ═══════════════════ -->
-<h2 align="center">🚀 Projects</h2>
+<h2 align="center">🚀 Featured Projects</h2>
 
 <div align="center">
   <a href="https://github.com/Makilesh/Evra"><img src="./assets/project-evra.svg" alt="Evra: private, on-device meeting notes for Windows" width="400"/></a>
@@ -83,6 +83,7 @@
   <a href="https://github.com/Makilesh/Lastday_Offboarding_agent"><img src="./assets/project-last-day.svg" alt="Last Day: GitHub org offboarding that breaks nothing" width="400"/></a>
   <a href="https://github.com/Makilesh/Chrome_tab_amnesty"><img src="./assets/project-tab-amnesty.svg" alt="Tab Amnesty: a Chrome extension that puts a whole project's tabs away" width="400"/></a>
   <a href="https://github.com/Makilesh/voice_engine_MVP"><img src="./assets/project-voice-engine.svg" alt="Voice Engine: full-duplex voice assistant you can interrupt" width="400"/></a>
+  <a href="https://github.com/Makilesh?tab=repositories"><img src="./assets/projects-more.svg" alt="More projects on GitHub: CUA-DELC Lung Disease Classifier, Text-to-SQL SLM, Sensitive Data Detection, GitHub Org Security" width="804"/></a>
 </div>
 
 <br>
